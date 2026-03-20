@@ -1,0 +1,8 @@
+langchain
+langchain-community
+ollama
+streamlit
+requests
+beautifulsoup4
+python-dotenv
+tavily-python
